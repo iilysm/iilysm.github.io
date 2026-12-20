@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 
 // Lightweight image carousel: auto-advance, arrows on hover, dots,
 // keyboard navigation when focused. No external dependencies.
-export default function Carousel({ images, interval = 7000, label }) {
+export default function Carousel({ images, interval = 7000, label, labels }) {
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
   const count = images.length
@@ -55,10 +55,10 @@ export default function Carousel({ images, interval = 7000, label }) {
 
       {count > 1 && (
         <>
-          <button className="carousel-btn prev" aria-label="previous image" onClick={() => go(-1)}>
+          <button className="carousel-btn prev" aria-label={labels.previous} onClick={() => go(-1)}>
             {'<'}
           </button>
-          <button className="carousel-btn next" aria-label="next image" onClick={() => go(1)}>
+          <button className="carousel-btn next" aria-label={labels.next} onClick={() => go(1)}>
             {'>'}
           </button>
           <div className="carousel-dots">
@@ -66,7 +66,7 @@ export default function Carousel({ images, interval = 7000, label }) {
               <button
                 key={img.src}
                 className={i === index ? 'active' : ''}
-                aria-label={`go to image ${i + 1}`}
+                aria-label={`${labels.goTo} ${i + 1}`}
                 onClick={() => setIndex(i)}
               />
             ))}

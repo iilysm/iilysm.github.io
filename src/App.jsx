@@ -104,7 +104,7 @@ function Projects({ content }) {
           </h2>
         </div>
         {content.projects.map((project, i) => (
-          <ProjectCard key={project.id} project={project} flip={i % 2 === 1} />
+          <ProjectCard key={project.id} project={project} labels={content.projectLabels} flip={i % 2 === 1} />
         ))}
       </div>
     </section>
@@ -135,7 +135,8 @@ export default function App() {
   useEffect(() => {
     localStorage.setItem('lang', lang)
     document.documentElement.lang = lang
-  }, [lang])
+    document.title = content.pageTitle
+  }, [lang, content.pageTitle])
 
   return (
     <>

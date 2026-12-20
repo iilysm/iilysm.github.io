@@ -1,7 +1,7 @@
 import Carousel from './Carousel.jsx'
 import { useReveal } from '../hooks/useReveal.js'
 
-export default function ProjectCard({ project, flip }) {
+export default function ProjectCard({ project, labels, flip }) {
   const [ref, revealClass] = useReveal()
 
   return (
@@ -11,12 +11,12 @@ export default function ProjectCard({ project, flip }) {
       className={`project ${flip ? 'flip' : ''} ${revealClass}`}
     >
       <div className="project-carousel">
-        <Carousel images={project.images} label={project.title} />
+        <Carousel images={project.images} label={project.title} labels={labels} />
       </div>
 
       <div className="project-body">
         <p className="project-meta">
-          nr. {project.nr} · {project.year}
+          {labels.number} {project.nr} · {project.year}
         </p>
         <h3>{project.title}</h3>
 
@@ -24,11 +24,15 @@ export default function ProjectCard({ project, flip }) {
           <p key={text.slice(0, 32)}>{text}</p>
         ))}
 
+        {project.footnote && (
+          <p><small>{project.footnote}</small></p>
+        )}
+
         {project.audio && (
           <div className="project-audio">
             <p>{project.audio.label}</p>
             <audio controls loop src={encodeURI(project.audio.src)}>
-              Your browser does not support the audio element.
+              {labels.audioFallback}
             </audio>
           </div>
         )}

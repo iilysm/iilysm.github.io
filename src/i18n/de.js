@@ -1,44 +1,43 @@
-// German content, ported verbatim from the v1 de/ pages.
-
 const de = {
+  pageTitle: 'Gianni — Softwareentwickler',
+  projectLabels: {
+    number: 'Nr.',
+    previous: 'Vorheriges Bild',
+    next: 'Nächstes Bild',
+    goTo: 'Zu Bild',
+    audioFallback: 'Dein Browser unterstützt die Audiowiedergabe nicht.',
+  },
   nav: {
     about: 'über mich',
     projects: 'projekte',
   },
 
   hero: {
-    kicker: '// willkommen auf meinem portfolio',
-    greeting: 'hi, ich bin gianni.',
-    tagline: 'softwareentwickler für web, mobile & interaktive medien.',
+    kicker: '// willkommen in meinem portfolio',
+    greeting: 'gianni.',
+    tagline: "softwareentwickler & masterstudent der informatik.",
     cta: 'projekte ansehen',
     intro:
-      'Hi, ich bin Softwareentwickler und Informatik-Masterstudent. Ich entwickle Full-Stack-Webanwendungen, ' +
-      'iOS- und Mixed-Reality-Apps sowie interaktive Erlebnisse. Dabei lege ich Wert darauf, sie sicher und ' +
-      'datenschutzfreundlich zu gestalten. Ich suche eine Werkstudentenstelle in der Softwareentwicklung, ' +
-      'IT oder im Security Engineering.',
+      "Hi, ich bin Gianni. Ich finde gern heraus, wie Dinge funktionieren, wie sie kaputtgehen und wie man sie besser bauen kann. Mich interessieren maschinelles Lernen und verteilte Systeme genauso wie IT-Sicherheit und Spatial Computing.",
   },
 
   about: {
     heading: 'über mich',
     paragraphs: [
-      'Code, Netzwerke, Daten: Mein Portfolio zeigt meine gesamte technische Bandbreite. Ich baue ' +
-        'VM-basierte Netzwerkarchitekturen, entwickle Full-Stack-Webanwendungen und tauche tief in ' +
-        'Data Science und Machine Learning ein.',
-      'Ob beim Entwickeln einer Mixed Reality-Anwendung für meine Bachelorarbeit oder beim ' +
-        'Konstruieren kniffliger Capture-The-Flag (CTF) Challenges, ich liebe es, mich in neue ' +
-        'Technologien hineinzufuchsen und Schwachstellen aufzudecken.',
-      'Mein Ziel? Digitale Produkte zu bauen, die von Grund auf durchdacht, sicher und wirklich nützlich ' +
-        'sind. Scrolle einfach nach unten, um die einzelnen Projekte zu erkunden und zu sehen, wie ich ' +
-        'das in die Praxis umsetze.',
+      "Zur Informatik bin ich über Computerspiele gekommen. Ich habe gern an Software getüftelt und wollte wissen, wie man einen Jailbreak hinbekommt. Mit der Zeit habe ich die Arbeit schätzen gelernt, die in all den Dingen steckte, die ich auseinandernehmen wollte.",
+      "Zurzeit beschäftige ich mich vor allem mit maschinellem Lernen und IT-Infrastruktur. Besonders spannend finde ich Adversarial Machine Learning, weil da einiges zusammenkommt, was mir an der Informatik Spaß macht.",
+      "Ich habe auch eine Schwäche für Mensch-Computer-Interaktion. Ich habe an Mixed-Reality-Anwendungen für die Apple Vision Pro gearbeitet. Gerade beschäftige ich mich damit, wie sich Kunstobjekte in Unity digital rekonstruieren lassen.",
+      "Während meines Auslandssemesters in Japan habe ich mich zum ersten Mal mit Data Science beschäftigt. Dort bin ich auch ziemlich tief in die Welt der experimentellen elektronischen Musik eingetaucht. Japanisch lerne ich immer noch.",
     ],
-    skillsHeading: 'IT-Kenntnisse',
+    skillsHeading: 'Kenntnisse & Sprachen',
     skills: [
-      { label: 'Programmiersprachen', value: 'Python, C, JavaScript, Swift' },
-      { label: 'Frameworks & Bibliotheken', value: 'Django REST Framework, SwiftUI, Combine, NumPy, PyTorch' },
-      { label: 'Datenbanken', value: 'MySQL, MongoDB' },
-      { label: 'Tools & Infrastruktur', value: 'Git, Linux, Bash, Docker, Vagrant, Unity, Reality Composer Pro, Blender' },
-      { label: 'Security', value: 'Hack The Box (CTF), Applied Security Lab (Top 10/150)' },
-      { label: 'Interessen', value: 'Elektronische Musikproduktion, Klangsynthese (Ableton Live, Max/MSP), CTFs' },
+      { label: 'Programmiersprachen', value: 'Python, C, Swift' },
+      { label: 'Maschinelles Lernen & Data Science', value: 'PyTorch, scikit-learn, NumPy, Pandas' },
+      { label: 'Backend-Entwicklung & Datenbanken', value: 'Django, Flask, MySQL, MongoDB' },
+      { label: 'DevOps & IT-Infrastruktur', value: 'Linux, Git, Docker, Kubernetes, Vagrant' },
+      { label: '3D & Spatial Computing', value: 'Unity, Reality Composer Pro, Blender' },
+      { label: 'Sprachen', value: 'Deutsch (Muttersprache), Englisch (fließend), Griechisch (Herkunftssprache), Japanisch (N4)' },
+      { label: 'Interessen', value: 'Elektronische Musikproduktion & Klangsynthese (Max/MSP, Ableton Live), CTFs' },
     ],
   },
 
@@ -49,189 +48,153 @@ const de = {
       id: 'ctf',
       nr: 0,
       year: 2026,
-      title: 'Cybersecurity CTF-Plattform',
+      title: 'CTF-Plattform für IT-Sicherheit',
       images: [
-        { src: '/img/ctf/flag.png', caption: 'Flag für die zweite Application-Challenge' },
-        { src: '/img/ctf/code.png', caption: 'Backend-Implementierung in Django' },
-        { src: '/img/ctf/cctv.png', caption: 'CCTV Challenge' },
-        { src: '/img/ctf/nmap.png', caption: 'Netzwerk-Scanning mit Nmap' },
-        { src: '/img/ctf/win.png', caption: 'Capture the Flag abgeschlossen' },
+        { src: '/img/ctf/flag.png', caption: "Eine der ersten Flags, versteckt im Profil eines Mitglieds." },
+        { src: '/img/ctf/code.png', caption: "Ein Blick ins Django-Backend. Da hat wohl jemand ein TODO übersehen." },
+        { src: '/img/ctf/cctv.png', caption: "Die interne Videoüberwachung. Jemand hat im Serverraum einen Klebezettel hinterlassen." },
+        { src: '/img/ctf/nmap.png', caption: "Mit Nmap auf Erkundungstour im virtuellen Netzwerk." },
+        { src: '/img/ctf/win.png', caption: "Drei virtuelle Maschinen später ist auch die letzte Flag gefunden." },
       ],
       paragraphs: [
-        'Diese interaktive, mehrstufige Capture-The-Flag (CTF) Challenge verbindet Application Security ' +
-          'und Network Security zu einem realistischen Angriffsszenario. Das gesamte Projekt ist als ' +
-          'kompaktes "Infrastructure as Code"-Paket konzipiert: Studierende können die Challenge ' +
-          'einfach als ZIP-Datei herunterladen und via Vagrant mit einem einzigen Befehl lokal in einer ' +
-          'isolierten Umgebung starten: echtes Plug & Play ohne komplexe Konfigurationen.',
-        'Der Einstieg erfolgt über eine von mir entwickelte Django-Webanwendung, auf der klassische ' +
-          'Web-Schwachstellen aufgespürt und ausgenutzt werden müssen. Dieser erfolgreiche Web-Exploit ' +
-          'dient den Spielern als Sprungbrett in die Kommandozeile (CLI). Von dort aus analysieren und ' +
-          'penetrieren sie mittels Nmap ein isoliertes Netzwerk aus drei virtuellen Maschinen. Durch diese ' +
-          'Multi-VM-Topologie bleibt die gesamte Infrastruktur plattformübergreifend reproduzierbar und portabel.',
+        "Eine eigene Capture-the-Flag-Challenge zu entwickeln, war ein interessanter Perspektivwechsel. Diesmal durfte ich die Sicherheitslücken absichtlich einbauen.",
+        "Ich habe mit Django eine Webanwendung entwickelt, über die man in ein Netzwerk aus drei virtuellen Maschinen gelangt. Wer die Schwachstellen in der Anwendung findet und ausnutzt, bekommt Zugriff auf eine Shell. Von dort aus geht die Suche nach den übrigen Flags im Netzwerk weiter.",
+        "Mir war wichtig, dass die Studierenden die Challenge auf ihrem eigenen Rechner schnell zum Laufen bringen, unabhängig vom Betriebssystem. Mit Vagrant habe ich die Einrichtung der gesamten Umgebung automatisiert. Ein Befehl genügt.",
       ],
       tech: [
-        { label: 'Plattform', value: 'Web, Virtuelle Maschinen (Multi-VM-Topologie)' },
+        { label: 'Plattform', value: 'Web, virtuelle Maschinen' },
         { label: 'Sprachen', value: 'Python, Bash, HTML/CSS' },
         { label: 'Framework', value: 'Django' },
-        { label: 'Werkzeuge', value: 'Vagrant, Nmap, Git' },
+        { label: 'Tools', value: 'Vagrant, Nmap, Git' },
       ],
     },
     {
       id: 'thesis',
       nr: 1,
       year: 2025,
-      title: 'Mixed-Reality-Anwendung: Datenerfassung für Kinder greifbar machen',
+      title: 'Datenschutz mit der Apple Vision Pro greifbar machen',
       images: [
         {
           src: '/img/thesis/addison.png',
-          caption:
-            'ein Blick durch das Headset auf meine Bachelorarbeit: ein Gamification-Ansatz, um Kindern ' +
-            'Datenerfassung auf Alltagsgeräten beizubringen: Musikhören erzeugt "Informationskugeln", ' +
-            'die zu einem Nutzerprofil zusammengefügt werden.',
+          caption: 'Musik hören auf einem echten Smartphone. Die kleinen schwebenden Kugeln stehen für die Daten, die dabei gesammelt werden.',
         },
-        { src: '/img/thesis/blender.png', caption: 'Rendering des selbstgemachten Charaktermodells in der Open-Source-Software Blender' },
-        { src: '/img/thesis/reality composer.png', caption: 'unsere virtuellen und realen Objekte verbunden in einer Reality Composer Pro Szene' },
-        { src: '/img/thesis/xcode.png', caption: 'ein Blick auf meine Xcode-Struktur, wo ich UI-Elemente zum räumlichen Layout hinzufüge' },
+        {
+          src: '/img/thesis/blender.png',
+          caption: "Die Begleitfigur habe ich in Blender von Grund auf selbst modelliert. Die ziemlich schicke lila Mütze übrigens auch.",
+        },
+        {
+          src: '/img/thesis/reality composer.png',
+          caption: "In Reality Composer Pro füge ich die Szene zusammen. Mit dabei ist das digitale Gegenstück zum physischen Portal.",
+        },
+        {
+          src: '/img/thesis/xcode.png',
+          caption: 'Ein Blick auf den SwiftUI-Code hinter den schwebenden Menüs. Auch Buttons brauchen ihren Platz im dreidimensionalen Raum.',
+        },
       ],
       paragraphs: [
-        'Für meine Bachelorarbeit habe ich eine immersive Mixed-Reality-Anwendung (MR) für die Apple Vision ' +
-          'Pro entwickelt, die ein komplexes Datenschutz-Thema in ein greifbares, räumliches Erlebnis ' +
-          'verwandelt. Die Anwendung nutzt Gamification und Spatial Computing, um Kindern im Alter von ' +
-          '10–12 Jahren spielerisch zu vermitteln, wie alltägliche Geräte persönliche Daten erfassen und ' +
-          'Profile erstellen. Das Projekt basiert auf dem theoretischen Konzept einer früheren Masterarbeit ' +
-          'und entwickelt dieses zu einer voll funktionsfähigen Anwendung weiter.',
-        'Technisch verschmilzt die App die digitale und physische Welt mithilfe von SwiftUI, Combine, ' +
-          'RealityKit und ARKit zu einem sogenannten Tangible User Interface. Sobald ein Kind auf einem ' +
-          'echten Smartphone beispielsweise Musik hört, visualisiert die Mixed Reality unsichtbare ' +
-          'Datenströme als virtuelle Kugeln um das Gerät. Die Kinder sammeln diese Kugeln physisch ein und ' +
-          'bringen sie zu einem im Raum verankerten Datenportal. Ein virtueller Begleiter erklärt ' +
-          'anschließend kindgerecht, wie Algorithmen aus diesen Klicks ein detailliertes Nutzerprofil ' +
-          'ableiten. Die abschließende Evaluation bestätigte, dass dieser hochimmersive Ansatz zu einem ' +
-          'nachweislich tieferen Verständnis für Datenerfassung führt.',
+        "Wie erklärt man einem zehnjährigen Kind, was mit seinen Daten passiert, wenn es auf dem Handy Musik hört?",
+        "Für meine Bachelorarbeit habe ich eine Mixed-Reality-Anwendung für die Apple Vision Pro entwickelt. Damit können Kinder erkunden, wie Alltagsgeräte Daten sammeln und wie daraus ein Profil von ihnen entsteht.",
+        "Hört ein Kind zum Beispiel auf einem echten Smartphone Musik, erscheinen um das Gerät herum kleine virtuelle Kugeln. Jede steht für eine einzelne Information. Das Kind kann die Kugeln einsammeln und zu einem virtuellen Portal bringen. Dort erklärt eine Begleitfigur, was sich aus den gesammelten Informationen ableiten lässt.",
+        "Besonders spannend fand ich die Frage, wie zwei Objekte miteinander interagieren können, wenn jedes sein eigenes Koordinatensystem hat. Per Image Tracking habe ich virtuelle Inhalte an realen Gegenständen verankert. Für die Kollisionserkennung habe ich die lokalen Koordinaten der Objekte in ein gemeinsames System umgerechnet. Dessen Ursprung war die Position der Person mit dem Headset. So konnte ich die Position eines Objekts speichern und es in einem anderen Koordinatensystem neu erzeugen. Im Headset blieb es dabei an Ort und Stelle.",
+        "Das Konzept stammt aus einer früheren Masterarbeit. Ich habe die Anwendung mit SwiftUI, RealityKit, ARKit und Combine umgesetzt und die Begleitfigur in Blender von Grund auf selbst modelliert.",
       ],
       tech: [
         { label: 'Plattform', value: 'Apple Vision Pro (visionOS)' },
-        { label: 'Tech Stack', value: 'SwiftUI, Combine, RealityKit, ARKit' },
-        { label: 'Paradigma', value: 'Mixed Reality (MR) & Tangible User Interfaces' },
-        { label: 'Fokus', value: 'Data Privacy Education, Gamification, Spatial UI' },
+        { label: 'Technologien', value: 'SwiftUI, RealityKit, ARKit, Combine, Blender, Reality Composer Pro' },
+        { label: 'Schwerpunkte', value: 'Mixed Reality, räumliche Interaktion, Datenschutzbildung' },
       ],
     },
     {
       id: 'unity',
       nr: 2,
       year: 2024,
-      title: 'VR-Navigation & Agiler Workflow',
+      title: 'VR-Escape-Room: Navigation in virtuellen Umgebungen',
       images: [
-        { src: '/img/unity/poster.png', caption: 'wissenschaftliches Poster, das unsere Arbeit zusammenfasst' },
-        { src: '/img/unity/hamster.png', caption: 'unser Hauptcharakter-NPC, Gary der Hamster' },
-        { src: '/img/unity/ants.png', caption: 'Ameisen, die den Weg zum nächsten interessanten Punkt weisen' },
-        { src: '/img/unity/minimap.png', caption: 'unsere erweiterbare Minimap, verfügbar per Knopfdruck' },
-        { src: '/img/unity/sliding_puzzle.png', caption: 'Schiebepuzzle-Minispiel, muss abgeschlossen werden, um das nächste Level freizuschalten' },
-        { src: '/img/unity/game soundtrack.png', caption: 'Spiel-Soundtrack' },
+        { src: '/img/unity/poster.png', caption: "Ein Semester Arbeit auf einem Poster. Wie findet man sich in VR zurecht?" },
+        { src: '/img/unity/hamster.png', caption: "Das ist Gary. Ich habe erstaunlich viel Zeit mit der Frage verbracht, wann dieser Hamster auftauchen und was er sagen soll." },
+        { src: '/img/unity/ants.png', caption: "Im Zweifel einfach den Ameisen folgen." },
+        { src: '/img/unity/minimap.png', caption: "Wer sich lieber an einer Karte orientiert, kann unsere 3D-Minikarte per Knopfdruck vergrößern." },
+        { src: '/img/unity/sliding_puzzle.png', caption: "Eines der Rätsel, die es vor dem nächsten Level zu lösen gilt." },
+        { src: '/img/unity/game soundtrack.png', caption: "Endlich konnte ich all die Stunden in Ableton Live auch fürs Studium nutzen." },
       ],
       paragraphs: [
-        'Dieses immersive VR-Escape-Room-Erlebnis für die Meta Quest 3 untersucht im Rahmen eines ' +
-          'HCI-Forschungsmoduls die intuitive Benutzernavigation in virtuellen Räumen durch diegetische ' +
-          'Hinweise wie dynamische "Ameisenpfade" und Kompasse. Als Scrum Master eines dreiköpfigen Teams ' +
-          'übernahm ich die Koordination zwischen Design und technischer Umsetzung, steuerte die ' +
-          'Sprintziele in Jira und etablierte eine stabile Git-Pipeline mit wöchentlichen "Merge Mondays" ' +
-          'zur frühen Behebung von Merge-Konflikten. Neben der Teamkoordination und der Wegfindung via ' +
-          'Unity NavMesh komponierte ich den Soundtrack in Ableton Live.',
-        'Die narrative Tiefe und die spielerischen Herausforderungen basieren auf zwei von mir ' +
-          'entwickelten Kernfeatures. Zum einen programmierte ich die NPC-Logik für "Gary den Hamster", ' +
-          'einen virtuellen Begleiter, dessen Lebenszyklus, dynamische Spawnpunkte und kontextsensitive ' +
-          'Dialoge über eine maßgeschneiderte Zustandsmaschine (Finite State Machine) gesteuert werden. ' +
-          'Zum anderen entwarf ich eine zeitbegrenzte "Dark Mode"-Herausforderungsvariante: Dieser Modus ' +
-          'satirisiert moderne Dark-Mode-Themes und diente als UX-Experiment, um die Benutzereffizienz ' +
-          'unter Zeitdruck zu testen.',
+        "In einem Kurs zur Mensch-Computer-Interaktion haben wir zu dritt einen VR-Escape-Room für die Meta Quest 3 entwickelt. Wir haben verschiedene Orientierungshilfen ausprobiert, darunter einen Kompass, eine vergrößerbare Minikarte und eine Ameisenstraße, die zum nächsten Ziel führt.",
+        "Ziemlich viel Zeit habe ich in die Programmierung von Gary gesteckt. Das ist der Hamster, der einen durch das Spiel begleitet. Für sein Verhalten habe ich einen endlichen Zustandsautomaten programmiert. Je nach Spielstand entscheidet er, wann und wo Gary auftaucht und was er zu sagen hat.",
+        "Außerdem habe ich eine Aufgabe mit Zeitlimit entwickelt. Wir nannten sie Dark Mode, ein kleiner Seitenhieb auf die Beliebtheit dunkler Designs. Dabei konnten wir untersuchen, wie sich Spieler unter Zeitdruck orientieren.",
+        "In unserem Dreierteam war ich auch Scrum Master. Wir haben unsere Sprints in Jira geplant und uns für montags ein kleines Ritual angewöhnt. An den „Merge Mondays“ haben wir unsere Änderungen zusammengeführt, damit die Git-Branches nicht zu weit auseinanderdriften.",
+        "Den Soundtrack zum Spiel habe ich in Ableton Live komponiert. Du kannst ihn dir unten anhören.",
       ],
-      audio: { src: '/img/unity/game soundtrack.wav', label: 'Spiel-Soundtrack' },
+      audio: { src: '/img/unity/game soundtrack.wav', label: 'Soundtrack zum Spiel' },
       tech: [
-        { label: 'Hardware', value: 'Meta Quest 3' },
-        { label: 'Kerntechnologien', value: 'Unity, OpenXR, C#' },
-        { label: 'Management', value: 'Jira (Scrum), Git/GitHub' },
-        { label: 'Kreativsoftware', value: 'Ableton Live' },
+        { label: 'Plattform', value: 'Meta Quest 3' },
+        { label: 'Technologien', value: 'Unity, C#, OpenXR, NavMesh' },
+        { label: 'Zusammenarbeit', value: 'Scrum, Jira, Git, GitHub' },
+        { label: 'Audio', value: 'Ableton Live' },
       ],
     },
     {
       id: 'spotify',
       nr: 3,
       year: 2023,
-      title: 'Spotify-Datenanalyse: Vorhersage von Chart-Erfolgen',
+      title: 'Vorhersage der Beliebtheit von Songs auf Spotify',
       images: [
-        { src: '/img/report/report1.png', caption: 'Teil 1: Vorverarbeitung' },
-        { src: '/img/report/report2.png', caption: 'Teil 2: Datenbereinigung' },
-        { src: '/img/report/report3.png', caption: 'Teil 3: ML-Vorverarbeitung' },
-        { src: '/img/report/report4.png', caption: 'Teil 3: Einrichtung des linearen Regressionsmodells' },
-        { src: '/img/report/report5.png', caption: 'Teil 4: Visualisierung der Modellgenauigkeit' },
-        { src: '/img/report/report6.png', caption: 'Teil 5: Darstellung der Modellvorhersagen und Schlussfolgerung' },
+        { src: '/img/report/report1.png', caption: "Ein erster Blick auf einige der meistgestreamten Songs auf Spotify im Jahr 2023." },
+        { src: '/img/report/report2.png', caption: "Die Verteilung der Tonarten im Detail. Cis (C♯) scheint ein gutes Jahr zu haben." },
+        { src: '/img/report/report3.png', caption: "Ein Blick auf einige der interessanteren Kennzahlen von Spotify, darunter „Liveness“ und „Speechiness“." },
+        { src: '/img/report/report4.png', caption: "Hier teilen wir den Datensatz in Trainings- und Testdaten auf und trainieren mit scikit-learn ein lineares Regressionsmodell." },
+        { src: '/img/report/report5.png', caption: "Vorhergesagte und tatsächliche Streamingzahlen im Vergleich. Im Idealfall lägen all die kleinen blauen Punkte auf der roten Linie." },
+        { src: '/img/report/report6.png', caption: "Die Musikindustrie kann wohl erst mal aufatmen. Die Formel für einen Hit habe ich noch nicht gefunden." },
       ],
       paragraphs: [
-        'Entwickelt während eines Auslandssemesters in Japan, untersucht dieses Data-Science-Projekt ' +
-          'kritisch, ob der kommerzielle Erfolg eines Songs allein auf seinen intrinsischen Audioqualitäten ' +
-          'vorhergesagt werden kann. Auf Basis eines Kaggle-Datensatzes der meistgestreamten Songs und der ' +
-          'Spotify Audio Features API implementierten wir eine robuste Pipeline zur Datenbereinigung und ' +
-          'explorativen Analyse (EDA) in Python, um die Daten für eine lineare Regressionsmodellierung ' +
-          'vorzubereiten.',
-        'Das Training dreier Regressionsmodelle legte fundamentale Grenzen offen: Rein technische ' +
-          'API-Metriken wie "Tanzbarkeit" besaßen keinerlei Vorhersagekraft für Stream-Zahlen, da sie den ' +
-          'kulturellen Kontext eines Hits nicht erfassen können. Zudem entpuppte sich der stärkste ' +
-          'mathematische Prädiktor, die Platzierung in Playlists, als zirkuläre Korrelation. Popularität ' +
-          'bringt Songs auf Playlists, und Playlists erzwingen Popularität. Das Modell bildete somit ' +
-          'weniger eine Formel für einen Hit ab, sondern vielmehr die Netzwerkeffekte und Mechanismen der ' +
-          'Plattformökonomie. Diese Erkenntnis wird durch die Schließung der Spotify-API unterstrichen: ' +
-          'Nutzerdaten sind im Zeitalter generativer KI kein offenes Forschungsgut mehr, sondern ein streng ' +
-          'bewachtes Asset der Tech-Konzerne, das genau diese Netzwerkeffekte befeuert.',
+        "Während meines Auslandssemesters in Japan habe ich mich zum ersten Mal an Data Science versucht. Damals habe ich viel Musik gehört und selbst gemacht. Da lag es nahe, mit Spotify anzufangen.",
+        "Wir wollten herausfinden, ob sich anhand der musikalischen Eigenschaften eines Songs vorhersagen lässt, wie oft er gestreamt wird. Dazu haben wir einen Datensatz mit den meistgestreamten Songs auf Spotify untersucht. Uns interessierten unter anderem das Tempo, die Tonart, die Energie und das, was Spotify als „Danceability“ bezeichnet.",
+        "Wir haben die Daten in Python bereinigt und analysiert, drei lineare Regressionsmodelle mit unterschiedlichen Kombinationen von Merkmalen trainiert und ihre Vorhersagen mit den tatsächlichen Streamingzahlen verglichen.",
+        "Wie gut man zu einem Song tanzen kann, sagt offenbar wenig darüber aus, wie oft er gehört wird. Viel aussagekräftiger war die Zahl der Playlists, auf denen er zu finden war. Damit hatten wir allerdings ein Henne-Ei-Problem. Beliebte Songs landen auf mehr Playlists. Und je mehr Playlists einen Song enthalten, desto bekannter kann er dadurch werden.",
+        "Dabei habe ich früh gelernt, dass ein Modell immer besser vorhersagen kann, was passiert, und trotzdem kaum etwas darüber verrät, warum es passiert.",
       ],
+      footnote: "Übrigens war Cis (C♯) die häufigste Tonart unter den 100 meistgestreamten Songs in unserem Datensatz.",
       tech: [
         { label: 'Sprache', value: 'Python (Jupyter Notebooks)' },
-        { label: 'Bibliotheken', value: 'Pandas, Scikit-learn, Matplotlib/Seaborn' },
-        { label: 'Fokus', value: 'Datenbereinigung, Kritische Analyse, Regressionsmodellierung' },
+        { label: 'Bibliotheken', value: 'Pandas, scikit-learn, Matplotlib, Seaborn' },
+        { label: 'Schwerpunkte', value: 'Explorative Datenanalyse, Merkmalsauswahl, lineare Regression' },
       ],
     },
     {
       id: 'flappy',
       nr: 4,
       year: 2022,
-      title: 'Flappy Speaker: Grundlagen in Spieleentwicklung & Modding',
+      title: 'Flappy Speaker: Meine ersten Schritte in der Spieleentwicklung',
       images: [
-        { src: '/img/flappySpeaker/title.png', caption: 'Titelbildschirm von "Flappy Speaker"' },
-        { src: '/img/flappySpeaker/ground.png', caption: 'ich habe die Regeln geändert, um das Rutschen auf dem Boden zu ermöglichen, bevor der Parkour beginnt' },
-        { src: '/img/flappySpeaker/game.png', caption: 'ich habe auch die Schwerkraft und den Abstand zwischen Rohren / Scheiben angepasst' },
-        { src: '/img/flappySpeaker/game2.png', caption: 'die Grafiken sind 2D-Pixelart, die als Spiel-Sprites im Love2D-Framework verwendet werden' },
-        { src: '/img/flappySpeaker/lost.png', caption: 'das Spiel ist immer noch nicht einfach...' },
-        { src: '/img/flappySpeaker/speakerGrid.png', caption: 'GIMP-Datei des Charakter-Sprites' },
-        { src: '/img/flappySpeaker/discGrid.png', caption: 'GIMP-Datei des Disc-Sprites' },
-        { src: '/img/flappySpeaker/vscode.png', caption: 'Ich habe direkt mit dem verfügbaren Code aus dem GD50-Kurs von Harvard gearbeitet' },
+        { src: '/img/flappySpeaker/title.png', caption: "Der Titelbildschirm von Flappy Speaker." },
+        { src: '/img/flappySpeaker/ground.png', caption: "Ein kleines Zugeständnis. Bis zu den ersten Hindernissen kannst du einfach über den Boden rutschen." },
+        { src: '/img/flappySpeaker/game.png', caption: "Ich habe mit der Schwerkraft und den Abständen zwischen den Hindernissen experimentiert, damit es sich halbwegs natürlich anfühlt, einen Lautsprecher zu fliegen." },
+        { src: '/img/flappySpeaker/game2.png', caption: "Ein vielversprechender Start." },
+        { src: '/img/flappySpeaker/lost.png', caption: "Das Spiel ist immer noch nicht einfach..." },
+        { src: '/img/flappySpeaker/speakerGrid.png', caption: "Hier zeichne ich den Protagonisten in GIMP, Pixel für Pixel." },
+        { src: '/img/flappySpeaker/discGrid.png', caption: "So stelle ich mir das mit dem CD-Brennen vor." },
+        { src: '/img/flappySpeaker/vscode.png', caption: "Hier hat alles angefangen. Der ursprüngliche Lua-Code aus dem GD50-Kurs der Harvard University." },
       ],
       paragraphs: [
-        'Dieses Projekt entstand im Rahmen von Harvards Online-Kurs GD50 (Introduction to Game ' +
-          'Development) und markiert meinen Einstieg in die strukturierte Softwareentwicklung. Die ' +
-          'Kernaufgabe bestand darin, eine bestehende, Lua-basierte Implementierung von Flappy Bird im ' +
-          'LÖVE 2D Framework zu dekonstruieren und durch eigenes Modding kreativ zu transformieren.',
-        'Der Übergang vom analytischen Nutzer zum aktiven Entwickler erforderte den Einblick in eine ' +
-          'fremde Codebasis. Durch die Analyse der Spielarchitektur identifizierte ich mathematische ' +
-          'Kernvariablen und manipulierte so Physikparameter wie Schwerkraft, Spielergeschwindigkeit und ' +
-          'die Regeln zur Kollisionserkennung. Neben der logischen Code-Ebene verpasste ich dem Spiel ' +
-          'einen kompletten Reskin in GIMP: Ein "lila" Pixelart-Thema, bei dem der klassische Vogel durch ' +
-          'einen Lautsprecher und die Rohre durch brennende CDs ersetzt wurden. Diese frühe Erfahrung, ' +
-          'Design mit technischer Logik zu verbinden, weckte meine Begeisterung für System-Modifikation ' +
-          'und Reverse Engineering.',
+        "Bei einem meiner ersten Programmierprojekte musste ich herausfinden, wie man einen Lautsprecher zwischen brennenden CDs hindurchfliegen lässt.",
+        "2022 habe ich den Onlinekurs GD50 der Harvard University zur Spieleentwicklung durchgearbeitet. Eine der Aufgaben war es, eine bestehende Version von Flappy Bird zu verändern. Sie war in Lua geschrieben und nutzte das Framework LÖVE 2D.",
+        "Um mich mit dem Code vertraut zu machen, habe ich mit der Schwerkraft, der Kollisionserkennung und den Abständen zwischen den Hindernissen experimentiert. Außerdem kann der Lautsprecher jetzt bis zum ersten Hindernis über den Boden rutschen. So bleibt am Anfang etwas mehr Zeit, um sich zu orientieren.",
+        "Für den neuen Look habe ich in GIMP eigene Pixelgrafiken gezeichnet, mit Motiven aus der Musikwelt und viel Lila.",
+        "Trotz aller Bemühungen ist das Spiel immer noch ziemlich schwierig.",
       ],
       tech: [
-        { label: 'Plattform', value: 'PC (LÖVE 2D Framework)' },
-        { label: 'Sprache', value: 'Lua' },
-        { label: 'Kontext', value: 'Harvard GD50 (Introduction to Game Development)' },
-        { label: 'Tools', value: 'GIMP, LÖVE 2D' },
+        { label: 'Plattform', value: 'PC' },
+        { label: 'Technologien', value: 'Lua, LÖVE 2D' },
+        { label: 'Tools', value: 'GIMP' },
+        { label: 'Kurs', value: 'Harvard GD50 — Introduction to Game Development' },
       ],
     },
   ],
 
   footer: {
-    line1: 'designed & built by gianni',
-    before: 'v2 (react + vite) · v1 mit bootstrap gebaut im Kurs ',
-    linkText: '"Webtechnologien"',
-    after: ' @ TU Berlin',
+    line1: 'entworfen & entwickelt von gianni',
+    before: 'v2 mit React und Vite · v1 mit Bootstrap im Kurs ',
+    linkText: '„Webtechnologien“',
+    after: ' an der TU Berlin',
     courseUrl:
       'https://moseskonto.tu-berlin.de/moses/modultransfersystem/bolognamodule/beschreibung/anzeigen.html?nummer=40000&version=10',
   },

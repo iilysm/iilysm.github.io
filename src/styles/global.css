@@ -139,6 +139,24 @@ section {
   opacity: 0.35;
 }
 
+@media (max-width: 440px) {
+  .nav-inner {
+    padding: 0 12px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links .idx {
+    display: none;
+  }
+
+  .nav-lang {
+    gap: 4px;
+  }
+}
+
 /* ---------- hero ---------- */
 .hero {
   min-height: calc(100vh - 64px);
@@ -257,6 +275,7 @@ section {
   font-family: var(--font-retro);
   font-size: 0.75rem;
   color: var(--accent);
+  line-height: 1.6;
   margin-bottom: 22px;
 }
 
